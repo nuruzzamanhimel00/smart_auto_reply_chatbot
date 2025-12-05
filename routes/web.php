@@ -35,7 +35,7 @@ use App\Http\Controllers\Admin\ChatManagementController;
 // Route::redirect('/', 'login');
 
 //=============================== Guest Routes =============================//
-Route::get('/',[HomepageController::class,'index'] )->name('dashboard');
+Route::get('/',[HomepageController::class,'index'] );
 
 // ============================== Chart Routes ============================ //
 // Route::get('/chat',[ChatController::class,'index'] )->name('chat');
